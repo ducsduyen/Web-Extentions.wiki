@@ -1,6 +1,16 @@
 Welcome to the jquery.photoSwipe.lightbox wiki!
 
 This plugin create lightbox image viewer using photoSwipe.
+    
+`<link href="/scripts/photoswipe/photoswipe.css" rel="stylesheet" />`
+    
+`<link href="/scripts/photoswipe/default-skin/default-skin.css" rel="stylesheet" />`
+
+`<script src="/scripts/photoswipe/photoswipe.min.js"></script>`
+    
+`<script src="/scripts/photoswipe/photoswipe-ui-default.min.js"></script>`
+    
+`<script src="/scripts/jquery.photoswipe.min.js"></script>`
 
  
 
